@@ -1,0 +1,2 @@
+res = `ls`
+res = `pwd`
